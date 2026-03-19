@@ -1,6 +1,14 @@
 Zstandard library : usage examples
 ==================================
 
+- [Artemis hello 1](artemis_hello_1.c) :
+  Simple hello program demonstrating basic C output.
+  Minimal example program.
+
+- [Artemis hello 2](artemis_hello_2.c) :
+  Simple hello program demonstrating basic C output.
+  Minimal example program.
+
 - [Simple compression](simple_compression.c) :
   Compress a single file.
   Introduces usage of : `ZSTD_compress()`
